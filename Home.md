@@ -14,7 +14,5 @@ With Vaccy it is the easiest thing in the world to get an overview about made an
 
 Now is the perfect time to get your vaccinations in order!
 
-Design should resemble the below app
-
-https://apps.apple.com/us/app/vaccy/id1011693505
+![Alt text](/relative/path/to/img.jpg?raw=true "Optional Title")
 
