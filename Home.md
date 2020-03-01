@@ -14,7 +14,7 @@ With Vaccy it is the easiest thing in the world to get an overview about made an
 
 Now is the perfect time to get your vaccinations in order!
 
-![App Design](https://raw.githubusercontent.com/swissbusybee/Vaccination-Tracker/Screenshot 2020-03-01 at 15.48.59.png)
+![App Design](/Vaccination-Tracker/Screenshot 2020-03-01 at 15.48.59.png)
 
-![Alt text](github.com/Vaccination-Tracker/Screenshot 2020-03-01 at 15.32.57.png?raw=true "Optional Title")
+![Alt text](Screenshot 2020-03-01 at 15.48.59.png?raw=true "Title")
 
