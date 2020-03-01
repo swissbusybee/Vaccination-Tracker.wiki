@@ -1,18 +1,35 @@
-Welcome to the Vaccination-Tracker wiki!
+# Welcome to the Vaccination-Tracker wiki!
 
-Vaccination Tracker is a useful App, that helps you managing your Vaccination Records and those of your family.
+No more lost vaccination records! Track vaccinations with ease and manage records securely across mobile devices with Vaccination Tracker. Accessing your vaccination records on the go has never been easier.  Vaccination Tracker is a useful App, that helps you managing your digital Vaccination Records and those of your family.
 
-We want you always to be protected against diseases and accurate informed about your immunization status. But how to keep an overview, if everything is so complicated?
+## Why use this app: 
 
-There are dozens of diseases with single or combined vaccines. For almost every disease is a different number of basic, catch-up and booster immunizations - with different time intervals.
+- we don't keep this important information on a piece of paper, we save it...
+- we don't always know where we have put our vaccination record...
+- a doctor consulted in an emergency, or when away from home, doesn't know our vaccination record...
+- if we lose our vaccination record, we sometimes have to be revaccinated when we don't really need to be...
+- we want to be able to choose our vaccinations according to our personal situation...
+- we don't always remember that a vaccination is due in a few months' time..
 
-Does your paper vaccination certificate help you out with those issues? We don’t think so - and what is when it’s get lost? Let it at home with your other medical documents and use Vaccy.
+**Now is the perfect time to get your vaccinations in order!**
 
-We want you to be better informed than those only with paper cards, and incidentally help to ensure that the whole society is better protected. Therefore, we have developed Vaccy - your digital vaccination records.
+### Key Features:
 
-With Vaccy it is the easiest thing in the world to get an overview about made and pending vaccinations. Insert quickly your taken vaccinations and find out when the next recommended vaccinations are due!
+- Secure User Profile incl blood type, special conditions like allergies, etc & doctor name and address
 
-Now is the perfect time to get your vaccinations in order!
+- Create and manage profiles for your whole family
+
+- Learn about outbreaks of vaccine-preventable diseases in your area
+
+- Detailed general info & suggested schedule for routine vaccines in country
+
+- Log of Vaccines given status, given date, place, manufacturer name and vaccine number. 
+
+- Authorize your doctor or pharmacist to access it: this allows them to see which vaccines you have recorded, to complete them if necessary and to validate them, so that this official vaccination record can then be printed out as often as you wish
+
+- Alerts for next vaccine due and set reminders
+
+- Export vaccines taken logs by email, pdf, dropbox, icloud
 
 ![](https://user-images.githubusercontent.com/57941311/75627974-32671700-5bd5-11ea-853b-6f511b702151.png)
 
