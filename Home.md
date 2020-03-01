@@ -29,7 +29,7 @@ No more lost vaccination records! Track vaccinations with ease and manage record
 
 - Alerts for next vaccine due and set reminders
 
-- Export vaccines taken logs by email, pdf, dropbox, icloud
+- Export records by email, pdf, dropbox, icloud
 
 ![](https://user-images.githubusercontent.com/57941311/75627974-32671700-5bd5-11ea-853b-6f511b702151.png)
 
